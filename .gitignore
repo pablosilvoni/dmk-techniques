@@ -1,0 +1,27 @@
+# Prototipo excluido por ahora (se subirá más adelante)
+Prototipo RVE 1D/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Registros
+*.log
+
+# LaTeX auxiliares
+*.aux
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
